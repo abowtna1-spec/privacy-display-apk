@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ستار الخصوصية</string>
+    <string name="app_subtitle">حماية الشاشة من المتطفلين بجانب الهاتف</string>
+    <string name="tile_label">ستار الخصوصية</string>
+
+    <string name="status_on">مفعّل الآن — الشاشة محمية</string>
+    <string name="status_off">متوقف — اضغط للتشغيل</string>
+    <string name="btn_turn_on">تشغيل الحماية</string>
+    <string name="btn_turn_off">إيقاف الحماية</string>
+
+    <string name="perm_title">مطلوب إذن الظهور فوق التطبيقات</string>
+    <string name="perm_desc">اسمح للتطبيق برسم طبقة التعتيم فوق التطبيقات الأخرى ليعمل أثناء الدردشة والكتابة.</string>
+    <string name="perm_grant">منح الإذن الآن</string>
+
+    <string name="section_preview">معاينة مباشرة</string>
+    <string name="section_presets">أوضاع سريعة</string>
+    <string name="preset_light">خفيف</string>
+    <string name="preset_balanced">متوازن</string>
+    <string name="preset_max">أقصى حماية</string>
+
+    <string name="section_modes">شكل التعتيم</string>
+    <string name="mode_vignette">تعتيم الجوانب</string>
+    <string name="mode_curtain">ستائر حادة</string>
+    <string name="mode_keyboard">حماية الكيبورد</string>
+    <string name="mode_louvers">شرائح مجهرية</string>
+    <string name="mode_full">تعتيم شامل</string>
+
+    <string name="section_adjust">الضبط الدقيق</string>
+    <string name="label_darkness">شدة التعتيم</string>
+    <string name="label_width">عرض التعتيم الجانبي</string>
+    <string name="label_softness">نعومة التدرج</string>
+    <string name="label_keyboard_height">ارتفاع حماية الكيبورد</string>
+
+    <string name="section_tint">لون الطبقة</string>
+    <string name="tint_black">أسود OLED</string>
+    <string name="tint_navy">كحلي ليلي</string>
+    <string name="tint_warm">دافئ للعين</string>
+
+    <string name="section_smart">ميزات ذكية</string>
+    <string name="tilt_title">تعتيم ذكي عند ميل الهاتف</string>
+    <string name="tilt_desc">يزيد التعتيم الجانبي تلقائياً إذا مال الهاتف يميناً أو يساراً</string>
+    <string name="bubble_title">زر عائم سريع</string>
+    <string name="bubble_desc">أيقونة صغيرة شفافة تتيح لك التشغيل والإيقاف من داخل أي تطبيق</string>
+    <string name="keep_touch_title">حماية اللمس (أندرويد 12+)</string>
+    <string name="keep_touch_desc">يحافظ على استجابة الأزرار والكتابة بدون حجب اللمس في التطبيقات</string>
+
+    <string name="tile_tip_title">أضفه إلى لوحة الإشعارات السريعة</string>
+    <string name="tile_tip_desc">اسحب شريط الإشعارات للأسفل مرتين ← اضغط تعديل (القلم) ← اسحب زر «ستار الخصوصية» لتشغيله بضغطة واحدة مثل ميزة S26 Ultra.</string>
+    <string name="tile_add_btn">إضافة تلقائية للوحة السريعة</string>
+
+    <string name="info_note_title">معلومة مهمة</string>
+    <string name="info_note_body">يعمل التطبيق بدون إنترنت ولا يجمع أي بيانات. يعتمد على طبقة تعتيم برمجية لتصعيب الرؤية من الجوانب، ولأفضل نتيجة خفّض سطوع الشاشة قليلاً. إن توقف اللمس داخل تطبيق بنكي، أوقف الستار مؤقتاً من الإشعار.</string>
+
+    <string name="notif_channel_name">خدمة ستار الخصوصية</string>
+    <string name="notif_channel_desc">إشعار مستمر للتحكم السريع في طبقة الخصوصية</string>
+    <string name="notif_title_on">ستار الخصوصية مفعّل</string>
+    <string name="notif_action_stop">إيقاف</string>
+    <string name="notif_action_mode">تبديل الوضع</string>
+</resources>
